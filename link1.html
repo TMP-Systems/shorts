@@ -2,47 +2,40 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dashboard</title>
   <link rel="icon" href="https://bexleyschools.instructure.com/favicon.ico">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #000;
+    }
+
+    video {
+      width: 100vw;
+      height: 100vh;
+      object-fit: contain;
+      display: block;
+    }
+  </style>
 </head>
 <body>
 
-  <iframe id="custom-frame" src="about:blank" style="width: 100%; height: 300px; border: 1px solid #ccc;"></iframe>
-
-  <script>
-    const iframe = document.getElementById('custom-frame');
-    const frameDoc = iframe.contentDocument || iframe.contentWindow.document;
-
-    const customCode = `
-      <!DOCTYPE html>
-    <html lang="en">
-    <head>
-      <style>
-        html, body {
-          margin: 0;
-          padding: 0;
-          height: 100%;
-          overflow: hidden;
-        }
-        iframe {
-          position: fixed;
-          inset: 0;
-          width: 100vw;
-          height: 100vh;
-          border: none;
-        }
-      </style>
-    </head>
-    <body>
-      <iframe src="https://tmp-systems.github.io/shorts/detective-knows-too-much.mp4" title="Fullscreen Content"></iframe>
-    </body>
-    </html>
-    `;
-
-    frameDoc.open();
-    frameDoc.write(customCode);
-    frameDoc.close();
-  </script>
+  <video 
+    src="https://tmp-systems.github.io/shorts/detective-knows-too-much.mp4" 
+    title="Fullscreen Content"
+    controls 
+    autoplay 
+    playsinline>
+  </video>
 
 </body>
 </html>
